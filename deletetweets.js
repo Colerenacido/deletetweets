@@ -1,4 +1,4 @@
-// === Delete ALL Tweets & Reposts (Safe Infinite Wipe 2025) ===
+// === Delete ALL Tweets & Reposts (Safe Infinite Wipe 2025) ====
 
 async function deleteAllTweets() {
     let deleted = 0;
